@@ -14,10 +14,6 @@ An MMORPG game,  currently working in windows PC platform, needs to be ported to
 2. Optimised to support tens of thousands of users.
 
 
-![Current System](https://github.com/chdeviprasad/projects/blob/main/resources/image-20210106141917301.png)
-
-
-
 
 ##### Goals for Porting
 
