@@ -13,6 +13,8 @@ An MMORPG game,  currently working in windows PC platform, needs to be ported to
 1. Implemented in  C++, with  MSSQL (SQL Server) as database (via ODBC)
 2. Optimised to support tens of thousands of users.
 
+![Current System](https://github.com/chdeviprasad/projects/blob/main/resources/image-20210106140006925.png)
+
 
 
 ##### Goals for Porting
